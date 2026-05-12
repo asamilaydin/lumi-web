@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support · Lumi</title>
+<style>
+  :root {
+    --bg: #FAF3E7;
+    --primary: #F4B393;
+    --primary-deep: #E07F5C;
+    --text: #2A2222;
+    --text-secondary: #6F5F58;
+    --card: #FFFFFF;
+    --border: rgba(0,0,0,0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    background: linear-gradient(160deg, var(--bg) 0%, #FFE9D6 100%);
+    color: var(--text);
+    line-height: 1.65;
+    min-height: 100vh;
+    padding: 0;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 22px 80px; }
+  header { text-align: center; margin-bottom: 36px; }
+  .logo {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-weight: 800; color: var(--primary-deep);
+    font-size: 22px; letter-spacing: -0.2px;
+  }
+  .logo-dot {
+    width: 12px; height: 12px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+  }
+  h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.5px; margin: 18px 0 10px; }
+  .subtitle { color: var(--text-secondary); font-size: 14px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 18px; padding: 28px; margin-top: 22px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+  }
+  h2 { font-size: 19px; font-weight: 700; margin: 22px 0 10px; color: var(--primary-deep); }
+  h2:first-child { margin-top: 0; }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 10px 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--primary-deep); font-weight: 600; }
+  .faq { margin: 14px 0; }
+  .faq-q { font-weight: 700; margin-top: 14px; color: var(--text); }
+  .faq-a { color: var(--text-secondary); margin-top: 4px; }
+  footer { text-align: center; color: var(--text-secondary); font-size: 13px; margin-top: 40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo">
+    <span class="logo-dot"></span> Lumi
+  </div>
+  <h1>Support</h1>
+  <p class="subtitle">Help and answers for using Lumi</p>
+</header>
+
+<div class="card">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq">
+  <p class="faq-q">How do I add a sleep entry?</p>
+  <p class="faq-a">From the home screen, tap the Sleep tile and then "Add". You can mark a sleep as ongoing (in progress) or set a specific start and end time.</p>
+
+  <p class="faq-q">Are my baby's data sent to your servers?</p>
+  <p class="faq-a">No. All your data is stored locally on your device. If you enable iCloud sync via Sign in with Apple, your data is backed up only to your own private iCloud account through Apple's infrastructure — we never see it.</p>
+
+  <p class="faq-q">How do I cancel my subscription?</p>
+  <p class="faq-a">Open Settings on your iPhone → tap your Apple ID at the top → Subscriptions → Lumi → Cancel. You can also tap "Manage subscription" inside Lumi's Settings.</p>
+
+  <p class="faq-q">How does the free trial work?</p>
+  <p class="faq-a">New subscribers get 7 days free. You can cancel anytime during the trial and you will not be charged. If you don't cancel, your subscription auto-renews and is billed to your Apple ID.</p>
+
+  <p class="faq-q">Can I use Lumi without a subscription?</p>
+  <p class="faq-a">Yes — the core tracking (sleep, feeding, diaper, health) is free. Premium adds smart predictions, unlimited entries, the music box of lullabies, Live Activity routine tracking, and detailed trends.</p>
+
+  <p class="faq-q">What happens if I delete my account?</p>
+  <p class="faq-a">Tapping "Delete my account" in Settings permanently removes your baby profile, all entries, memories, routines, photos, and your Apple sign-in token from this device. The action is irreversible.</p>
+
+  <p class="faq-q">How do I restore purchases on a new device?</p>
+  <p class="faq-a">Sign in with the same Apple ID you used originally, open Lumi → Settings → Restore Purchases. Your active subscription will be recognized automatically.</p>
+
+  <p class="faq-q">Can I export my baby's data?</p>
+  <p class="faq-a">Not yet — this feature is on the roadmap. In the meantime, your data stays safe in your iCloud backup.</p>
+
+  <p class="faq-q">Why isn't notification firing?</p>
+  <p class="faq-a">Make sure you allowed notifications when first asked. To re-enable: iPhone Settings → Notifications → Lumi → toggle "Allow Notifications" on.</p>
+</div>
+
+<h2>Still need help?</h2>
+<p>Open an issue on our <a href="https://github.com/asamilaydin/lumi-web/issues">support page</a> with a short description and a screenshot if possible. We typically respond within a few business days.</p>
+
+<h2>Bug reports & feature ideas</h2>
+<p>We welcome feedback. Please include:</p>
+<ul>
+  <li>iPhone model and iOS version</li>
+  <li>Lumi version (Settings → About)</li>
+  <li>Steps to reproduce the issue</li>
+</ul>
+
+</div>
+
+<footer>
+  © 2026 Lumi · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
+</footer>
+
+</div>
+</body>
+</html>

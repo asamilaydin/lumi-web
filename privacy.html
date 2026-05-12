@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gizlilik Sözleşmesi · Lumi</title>
+<style>
+  :root {
+    --bg: #FAF3E7;
+    --primary: #F4B393;
+    --primary-deep: #E07F5C;
+    --text: #2A2222;
+    --text-secondary: #6F5F58;
+    --card: #FFFFFF;
+    --border: rgba(0,0,0,0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    background: linear-gradient(160deg, var(--bg) 0%, #FFE9D6 100%);
+    color: var(--text);
+    line-height: 1.65;
+    min-height: 100vh;
+    padding: 0;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 22px 80px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    color: var(--primary-deep);
+    font-size: 22px;
+    letter-spacing: -0.2px;
+  }
+  .logo-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 18px 0 10px;
+  }
+  .updated {
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 28px;
+    margin-top: 22px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+  }
+  h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 22px 0 10px;
+    color: var(--primary-deep);
+  }
+  h2:first-child { margin-top: 0; }
+  p { margin: 10px 0; color: var(--text); }
+  ul { margin: 10px 0 10px 22px; }
+  li { margin: 6px 0; }
+  a {
+    color: var(--primary-deep);
+    font-weight: 600;
+  }
+  footer {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo">
+    <span class="logo-dot"></span> Lumi
+  </div>
+  <h1>Gizlilik Sözleşmesi</h1>
+  <p class="updated">Son güncelleme: 25 Nisan 2026</p>
+</header>
+
+<div class="card">
+
+<h2>Özet</h2>
+<p>Lumi, gizliliğinizi temel ilke kabul eder. Bebeğinize ait tüm bilgiler <strong>kendi cihazınızda</strong> saklanır; bizim sunucularımıza gönderilmez. Kullanıcı, iCloud senkronunu etkinleştirdiğinde verileri yalnızca kendi özel iCloud hesabında, Apple altyapısı üzerinden yedeklenir — biz bu verilere erişemeyiz.</p>
+
+<h2>1. Topladığımız Bilgiler</h2>
+<p>Aşağıdaki veriler yalnızca uygulamanın çalışması için cihazınızda saklanır:</p>
+<ul>
+  <li><strong>Bebek profili:</strong> ad, doğum tarihi, cinsiyet, avatar veya fotoğraf.</li>
+  <li><strong>Aktivite kayıtları:</strong> uyku, beslenme, bez değişimi ve sağlık olayları.</li>
+  <li><strong>Anılar:</strong> kullanıcı tarafından eklenen fotoğraflar ve notlar.</li>
+  <li><strong>Rutin tanımları:</strong> tekrarlı saat ve hatırlatma slotları.</li>
+  <li><strong>Apple ID kimliği:</strong> Sign in with Apple seçildiğinde Apple tarafından sağlanan benzersiz tanımlayıcı (e-posta toplanmaz).</li>
+</ul>
+
+<h2>2. Verileri Nasıl Kullanırız</h2>
+<ul>
+  <li>Uygulama içi tahminler, trendler ve bilgilendirici kartlar üretmek için yerel hesaplamalarla.</li>
+  <li>Bildirim hatırlatıcıları planlamak için cihazın UserNotifications altyapısı üzerinden.</li>
+  <li>Hesabınıza erişiminizi doğrulamak için Apple ID kimliği üzerinden.</li>
+</ul>
+<p>Verileriniz <strong>üçüncü taraflarla paylaşılmaz, satılmaz ve reklam amaçlı kullanılmaz</strong>.</p>
+
+<h2>3. Veri Saklama Yeri</h2>
+<ul>
+  <li><strong>Cihaz içi:</strong> SwiftData veritabanı + Documents dizini (fotoğraflar).</li>
+  <li><strong>iCloud (opsiyonel):</strong> Apple'ın CloudKit özel veritabanı. Yalnızca sizin Apple hesabınızdan erişilebilir.</li>
+  <li><strong>Anahtarlık (Keychain):</strong> oturum açma kimliği şifrelenmiş olarak.</li>
+</ul>
+<p>Lumi kendine ait bir uzak sunucu çalıştırmaz.</p>
+
+<h2>4. Çocukların Verisi</h2>
+<p>Uygulama, ebeveynlerin kendi bebeklerine ait verileri kaydetmesi için tasarlanmıştır. Veriler ebeveyn tarafından girilir ve sahiplik ebeveyne aittir. 13 yaş altı çocuklardan doğrudan veri toplamayız.</p>
+
+<h2>5. Bildirimler</h2>
+<p>Rutin slotları için yerel bildirimler kullanırız. Bu bildirimler tamamen cihaz içinde planlanır; içeriği üçüncü taraflarla paylaşılmaz. Sistem ayarlarından istediğiniz zaman izni geri alabilirsiniz.</p>
+
+<h2>6. Haklarınız</h2>
+<ul>
+  <li>Verilerinize erişme: uygulama içinden tüm kayıtları görüntüleyebilirsiniz.</li>
+  <li>Düzenleme: tüm girdileri uygulama içinde değiştirebilir veya silebilirsiniz.</li>
+  <li>Toplu silme: Ayarlar &gt; Veriler &gt; "Tüm kayıtları sil".</li>
+  <li>Hesabı kapatma: Ayarlar &gt; Hesap &gt; "Hesabımı sil" — tüm yerel veriler ve oturum kalıcı olarak silinir.</li>
+</ul>
+
+<h2>7. Üçüncü Taraf Hizmetler</h2>
+<ul>
+  <li><strong>Apple StoreKit:</strong> abonelik satın alma. Apple kendi gizlilik politikası kapsamında işler.</li>
+  <li><strong>Sign in with Apple:</strong> kimlik doğrulama. E-posta paylaşımı kullanıcı izniyle yapılır.</li>
+  <li><strong>iCloud / CloudKit:</strong> opsiyonel veri senkronu.</li>
+</ul>
+
+<h2>8. Veri Güvenliği</h2>
+<p>Verileriniz iOS'un yerel şifreleme katmanı tarafından korunur. iCloud senkronu kullanıldığında veriler aktarım sırasında ve depoda Apple altyapısıyla şifrelenir. Anahtarlık verileri TLS ile korunur.</p>
+
+<h2>9. Politikadaki Değişiklikler</h2>
+<p>Bu politikayı güncellediğimizde tarihi yenileriz ve uygulama içinden farkındalık sağlarız. Önemli değişikliklerde uygulama açılışında bilgilendirme gösteririz.</p>
+
+<h2>10. İletişim</h2>
+<p>Sorular, talepler ve veri silme istekleri için: <a href="mailto:destek@lumi.app">destek@lumi.app</a></p>
+
+</div>
+
+<footer>
+  © 2026 Lumi · <a href="terms.html">Kullanım Koşulları</a>
+</footer>
+
+</div>
+</body>
+</html>
